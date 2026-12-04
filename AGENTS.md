@@ -12,6 +12,8 @@ login (and 5 s later) and about 1 s after any watched cvar changes (`CVAR_UPDATE
 
 In combat it waits for `PLAYER_REGEN_ENABLED`. One option (checkbox under Esc > Options > AddOns, SavedVariable `ForeverLootSparklesDB.enabled`, default on); switching it off stops enforcing and writes the `DISABLED` value once (loot effect 0). Tested in the client: switching on shows the sparkle at once, switching off only takes effect after a full game restart (`/reload` is not enough), so switching it off prints a restart notice in chat (not a settings header with a shown predicate: Blizzard's options search runs those and gets tainted, CurseForge issue #4). The cvar part lives in
 `ForeverLootSparkles.lua`. `CreatorTooltip.lua` adds a line to the tooltips of the creator's characters, listed there by GUID.
+`Locales.lua` loads first and sets `ns.L`: the English text is the key and falls back to itself, so every
+player-facing string goes through `L["…"]`; translations (currently frFR) are blocks under their `GetLocale()` code.
 
 Bug reports about "Forever Loot Sparkles : Herbs & Ores" (folder `ForeverLootSparkles_Coloring`, by N3zr0k) often land
 here: flickering interact icons, the interact key switching itself off (its "Safe self target" option), its Lua errors

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0
+
+- French translation of the option, its tooltip and the restart notice in chat, thanks to Firnael.
+
 ## 2.1.0
 
 - The addon's creator has a "Forever Loot Sparkles Creator" line in the tooltip.
