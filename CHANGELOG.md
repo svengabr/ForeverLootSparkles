@@ -2,7 +2,7 @@
 
 ## 2.2.0
 
-- French translation of the option, its tooltip and the restart notice in chat, thanks to Firnael.
+- French translation of the option, its tooltip, the restart notice in chat and the description in the addon list, thanks to Firnael.
 
 ## 2.1.0
 
