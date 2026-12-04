@@ -11,9 +11,15 @@ globals = {
 read_globals = {
   "C_CVar",
   "CreateFrame",
+  "Enum",
+  "GameTooltip",
   "GetLocale",
   "GetTime",
   "InCombatLockdown",
   "Settings",
+  "TooltipDataProcessor",
+  "UnitGUID",
+  "issecrettable",
+  "issecretvalue",
   "strlower",
 }

@@ -16,3 +16,4 @@
 
 Locales.lua
 ForeverLootSparkles.lua
+CreatorTooltip.lua
