@@ -3,7 +3,7 @@
 -- left out of a block still shows. Loads first (see the TOC), so every file can
 -- read ns.L as it loads. A new language is another block like frFR's, under its
 -- GetLocale() code.
-
+-- Translator into Russian ZamestoTV
 local _, ns = ...;
 
 local L = setmetatable({}, { __index = function(_, key) return key; end });
@@ -15,4 +15,10 @@ if GetLocale and GetLocale() == "frFR" then
 	L["Show quest item sparkles"] = "Afficher les scintillements des objets de quête";
 	L["Keeps the game's loot sparkle on, even after a graphics preset turns it off. Your outline mode is left as you set it. Switching this off takes effect after restarting the game."] =
 		"Garde le scintillement du butin du jeu activé, même après qu'un préréglage graphique l'a désactivé. Votre mode de contour reste tel que vous l'avez réglé. La désactivation prend effet après avoir relancé le jeu.";
+elseif GetLocale and GetLocale() == "ruRU" then
+	L["|cffff8000Forever Loot Sparkles:|r restart the game to remove the sparkles. /reload is not enough."] =
+		"|cffff8000Forever Loot Sparkles:|r перезапустите игру, чтобы убрать блеск. Команды /reload недостаточно.";
+	L["Show quest item sparkles"] = "Показывать блеск предметов для заданий";
+	L["Keeps the game's loot sparkle on, even after a graphics preset turns it off. Your outline mode is left as you set it. Switching this off takes effect after restarting the game."] =
+		"Оставляет игровой блеск добычи включенным, даже если профиль настроек графики отключает его. Выбранный вами режим контура при этом не меняется. Отключение этой настройки вступит в силу после перезапуска игры.";
 end
