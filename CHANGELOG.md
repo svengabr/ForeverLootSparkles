@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.0
+
+- Russian translation of the option, its tooltip and the restart notice in chat, thanks to ZamestoTV.
+
 ## 2.2.0
 
 - French translation of the option, its tooltip, the restart notice in chat and the description in the addon list, thanks to Firnael.
